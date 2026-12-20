@@ -17,16 +17,16 @@ meta:
 about:
   title: Iris
   description: >-
-    Stop shipping agents on vibes. Iris scores every agent output for quality,
-    safety, and cost. It detects PII, credentials and prompt injection, checks
-    grounding and tool use, and compares runs with confidence intervals. The
+    Stop shipping agents on vibes. Send Iris a run and ask for a verdict on
+    quality, safety, and cost. Its rules cover PII, credentials, prompt injection,
+    grounding and tool use, and it compares runs with confidence intervals. The
     measured accuracy of its rules is published. An LLM judge is optional.
     Traces and verdicts stay local in SQLite, and the same image serves a
     dashboard. MIT licensed.
   icon: https://iris-eval.com/iris-logo-white-bg.png
 source:
   project: https://github.com/iris-eval/mcp-server
-  commit: c24e80aaece3a5032280a83c06a86c43065e6f24
+  commit: d02eb9c120b5730fcc1eccab81938700f5798141
 run:
   volumes:
     - iris-eval-data:/data
